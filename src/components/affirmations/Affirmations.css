@@ -1,0 +1,665 @@
+/* Affirmations.css */
+.affirmations-container {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+/* Header Styles */
+.affirmations-header {
+  margin-bottom: 32px;
+  text-align: center;
+}
+
+.page-title {
+  font-size: 2.25rem;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 8px;
+  background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.page-subtitle {
+  color: #64748b;
+  font-size: 1.1rem;
+  margin: 0;
+  line-height: 1.5;
+}
+
+.affirmations-content {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Modern Card Base */
+.modern-card {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+}
+
+.modern-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  border-color: #d1d5db;
+}
+
+/* Card Headers */
+.card-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.card-icon {
+  font-size: 1.5rem;
+  color: #3b82f6;
+}
+
+.card-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #1e293b;
+  margin: 0;
+}
+
+/* Mood Selection */
+.mood-selection {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.input-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  color: #374151;
+  font-size: 0.95rem;
+}
+
+.label-icon {
+  font-size: 1.1rem;
+  color: #64748b;
+}
+
+.mood-select {
+  padding: 12px 16px;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  font-size: 1rem;
+  background: white;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.mood-select:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.mood-select:disabled {
+  background: #f8fafc;
+  color: #94a3b8;
+  cursor: not-allowed;
+}
+
+/* Generate Button */
+.generate-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 14px 24px;
+  background: #3b82f6;
+  border: none;
+  border-radius: 12px;
+  color: white;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.generate-button:hover:not(:disabled) {
+  background: #2563eb;
+}
+
+.generate-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.generate-button.loading {
+  background: #f59e0b;
+}
+
+.button-icon {
+  font-size: 1.2rem;
+}
+
+.spinning {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Affirmation Card */
+.affirmation-card {
+  background: linear-gradient(135deg, #f0f9ff, #e0f2fe);
+  border: 1px solid #bae6fd;
+}
+
+.affirmation-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.affirmation-icon {
+  font-size: 1.5rem;
+  color: #0ea5e9;
+}
+
+.affirmation-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #0369a1;
+  margin: 0;
+  flex: 1;
+  margin-left: 12px;
+}
+
+.new-button {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 8px 12px;
+  color: #64748b;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 0.9rem;
+}
+
+.new-button:hover {
+  background: #f8fafc;
+  border-color: #d1d5db;
+  color: #3b82f6;
+}
+
+.affirmation-content {
+  text-align: center;
+}
+
+.affirmation-text {
+  font-size: 1.4rem;
+  font-weight: 500;
+  color: #0c4a6e;
+  line-height: 1.6;
+  margin-bottom: 24px;
+  font-style: italic;
+  text-align: center;
+}
+
+.affirmation-actions-bottom {
+  display: flex;
+  justify-content: center;
+}
+
+.save-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 24px;
+  background: #8b5cf6;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.save-button:hover:not(:disabled) {
+  background: #7c3aed;
+  transform: translateY(-1px);
+}
+
+.save-button:disabled {
+  opacity: 0.8;
+  cursor: not-allowed;
+}
+
+.save-button.saved {
+  background: #10b981;
+}
+
+.save-button.saved:hover {
+  background: #059669;
+}
+
+/* Tips Card */
+.tips-card {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+}
+
+.tips-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.tips-icon {
+  font-size: 1.4rem;
+  color: #3b82f6;
+}
+
+.tips-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #1e293b;
+  margin: 0;
+}
+
+.tips-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.tips-list li {
+  color: #64748b;
+  font-size: 0.9rem;
+  padding-left: 20px;
+  position: relative;
+  line-height: 1.4;
+}
+
+.tips-list li::before {
+  content: '•';
+  color: #3b82f6;
+  font-weight: bold;
+  position: absolute;
+  left: 8px;
+}
+
+/* Error Message */
+.error-message {
+  padding: 16px;
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  border-radius: 12px;
+  color: #dc2626;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-align: center;
+}
+
+.error-icon {
+  font-size: 1.2rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .affirmations-container {
+    padding: 16px;
+  }
+  
+  .page-title {
+    font-size: 1.8rem;
+  }
+  
+  .modern-card {
+    padding: 20px;
+  }
+  
+  .affirmation-header {
+    flex-direction: column;
+    gap: 12px;
+    text-align: center;
+  }
+  
+  .affirmation-title {
+    margin-left: 0;
+  }
+  
+  .affirmation-text {
+    font-size: 1.2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .page-title {
+    font-size: 1.6rem;
+  }
+  
+  .generate-button,
+  .save-button {
+    padding: 12px 20px;
+    font-size: 0.95rem;
+  }
+  
+  .affirmation-text {
+    font-size: 1.1rem;
+  }
+}
+
+/* Focus styles for accessibility */
+.mood-select:focus,
+.generate-button:focus,
+.new-button:focus,
+.save-button:focus {
+  outline: 2px solid #3b82f6;
+  outline-offset: 2px;
+}
+
+/* Smooth transitions */
+* {
+  transition: color 0.3s ease, background-color 0.3s ease, border-color 0.3s ease, transform 0.3s ease;
+}
+
+
+
+
+/* New Affirmation Card Styles */
+.affirmation-display-card {
+  position: relative;
+  border-radius: 24px;
+  padding: 40px 32px;
+  box-shadow: 
+    0 20px 40px rgba(0, 0, 0, 0.1),
+    0 8px 24px rgba(0, 0, 0, 0.05),
+    inset 0 1px 0 rgba(255, 255, 255, 0.4);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(20px);
+  overflow: hidden;
+  min-height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.affirmation-display-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, rgba(255,255,255,0.2) 0%, transparent 50%);
+  pointer-events: none;
+}
+
+.affirmation-content-wrapper {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  width: 100%;
+  max-width: 500px;
+}
+
+/* Quote Icon */
+.quote-icon {
+  font-size: 3rem;
+  color: rgba(59, 130, 246, 0.3);
+  margin-bottom: 20px;
+  opacity: 0.7;
+}
+
+/* Affirmation Text */
+.affirmation-text-container {
+  margin-bottom: 30px;
+}
+
+.affirmation-text-main {
+  font-size: 1.6rem;
+  font-weight: 500;
+  line-height: 1.6;
+  color: #1e293b;
+  text-align: center;
+  font-style: italic;
+  margin: 0;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  position: relative;
+  padding: 0 20px;
+}
+
+/* Mood Badge */
+.mood-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 20px;
+  padding: 8px 16px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Action Buttons */
+.affirmation-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.action-buttons-left {
+  display: flex;
+  gap: 8px;
+}
+
+.action-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(10px);
+}
+
+.new-btn {
+  background: rgba(59, 130, 246, 0.15);
+  color: #3b82f6;
+  border: 1px solid rgba(59, 130, 246, 0.3);
+}
+
+.new-btn:hover {
+  background: rgba(59, 130, 246, 0.25);
+  transform: translateY(-1px);
+}
+
+.copy-btn {
+  background: rgba(139, 92, 246, 0.15);
+  color: #8b5cf6;
+  border: 1px solid rgba(139, 92, 246, 0.3);
+}
+
+.copy-btn:hover {
+  background: rgba(139, 92, 246, 0.25);
+  transform: translateY(-1px);
+}
+
+.save-btn {
+  background: rgba(239, 68, 68, 0.15);
+  color: #ef4444;
+  border: 1px solid rgba(239, 68, 68, 0.3);
+}
+
+.save-btn:hover:not(.saved) {
+  background: rgba(239, 68, 68, 0.25);
+  transform: translateY(-1px);
+}
+
+.save-btn.saved {
+  background: rgba(16, 185, 129, 0.2);
+  color: #10b981;
+  border: 1px solid rgba(16, 185, 129, 0.3);
+}
+
+.btn-icon {
+  font-size: 1rem;
+}
+
+/* Corner Decorations */
+.corner-decoration {
+  position: absolute;
+  font-size: 1.2rem;
+  color: rgba(59, 130, 246, 0.3);
+  opacity: 0.6;
+}
+
+.top-left {
+  top: 15px;
+  left: 15px;
+}
+
+.top-right {
+  top: 15px;
+  right: 15px;
+}
+
+.bottom-left {
+  bottom: 15px;
+  left: 15px;
+}
+
+.bottom-right {
+  bottom: 15px;
+  right: 15px;
+}
+
+/* Floating Particles */
+.floating-particle {
+  position: absolute;
+  font-size: 1.5rem;
+  opacity: 0.4;
+  animation: float 6s ease-in-out infinite;
+  z-index: 1;
+}
+
+.particle-1 {
+  top: 20%;
+  left: 10%;
+  animation-delay: 0s;
+}
+
+.particle-2 {
+  top: 60%;
+  right: 15%;
+  animation-delay: 2s;
+}
+
+.particle-3 {
+  bottom: 20%;
+  left: 20%;
+  animation-delay: 4s;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+    opacity: 0.3;
+  }
+  50% {
+    transform: translateY(-20px) rotate(180deg);
+    opacity: 0.6;
+  }
+}
+
+/* Responsive Design for New Card */
+@media (max-width: 768px) {
+  .affirmation-display-card {
+    padding: 30px 20px;
+    min-height: 250px;
+  }
+  
+  .affirmation-text-main {
+    font-size: 1.3rem;
+    padding: 0 10px;
+  }
+  
+  .quote-icon {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+  }
+  
+  .affirmation-actions {
+    flex-direction: column;
+    gap: 12px;
+  }
+  
+  .action-buttons-left {
+    width: 100%;
+    justify-content: center;
+  }
+  
+  .action-btn {
+    flex: 1;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .affirmation-display-card {
+    padding: 25px 16px;
+  }
+  
+  .affirmation-text-main {
+    font-size: 1.1rem;
+  }
+  
+  .quote-icon {
+    font-size: 2rem;
+  }
+  
+  .mood-badge {
+    font-size: 0.8rem;
+    padding: 6px 12px;
+  }
+  
+  .action-btn {
+    padding: 8px 12px;
+    font-size: 0.85rem;
+  }
+}
+
+/* Enhanced focus styles */
+.action-btn:focus {
+  outline: 2px solid rgba(59, 130, 246, 0.5);
+  outline-offset: 2px;
+}

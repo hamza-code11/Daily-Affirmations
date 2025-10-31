@@ -1,0 +1,6 @@
+/* src/index.css - tiny reset */
+body { font-family: Inter, system-ui, Arial; margin:0; padding:0; background:#fbfcff; color:#0f172a; }
+input { padding: 10px; border: 1px solid #ddd; border-radius: 6px; }
+button { padding: 10px 12px; border-radius: 6px; border: none; background:#2563eb; color:white; cursor: pointer; }
+button[disabled] { opacity: .6; cursor: not-allowed; }
+a { color: #2563eb; text-decoration: none; }
